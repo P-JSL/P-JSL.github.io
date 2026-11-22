@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "captured_at": "2026-11-21T09:53:52Z",
+  "captured_at": "2026-11-22T09:50:22Z",
   "timezone": "Asia/Seoul",
   "source": "GitHub Releases REST API: assets[].download_count",
   "series": [
@@ -61,7 +61,7 @@
       "filename": "SyousetuTranslate-Web-Windows-x86.zip",
       "assetPrefix": "SyousetuTranslate",
       "source": "release",
-      "total": 24,
+      "total": 25,
       "status": "available"
     },
     {
@@ -303,6 +303,19 @@
         "home:tools-jeus-go": 3,
         "home:tools-jeus-rust": 11,
         "home:tools-novel-rust": 24,
+        "home:gacha-pickup-calculator-windows": 55,
+        "video-extension-local": null
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "counts": {
+        "video-desktop": 7,
+        "home:folderorganizer-rust": 22,
+        "home:bmvqolwnrrm46g5": 45,
+        "home:tools-jeus-go": 3,
+        "home:tools-jeus-rust": 11,
+        "home:tools-novel-rust": 25,
         "home:gacha-pickup-calculator-windows": 55,
         "video-extension-local": null
       }
