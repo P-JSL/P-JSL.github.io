@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "captured_at": "2026-11-24T12:33:37Z",
+  "captured_at": "2026-11-25T11:23:24Z",
   "timezone": "Asia/Seoul",
   "source": "GitHub Releases REST API: assets[].download_count",
   "series": [
@@ -31,7 +31,7 @@
       "filename": "FolderOrganizer-Windows-x64.zip",
       "assetPrefix": "",
       "source": "release",
-      "total": 46,
+      "total": 47,
       "status": "available"
     },
     {
@@ -61,7 +61,7 @@
       "filename": "SyousetuTranslate-Web-Windows-x86.zip",
       "assetPrefix": "SyousetuTranslate",
       "source": "release",
-      "total": 26,
+      "total": 27,
       "status": "available"
     },
     {
@@ -71,7 +71,7 @@
       "filename": "gacha_pickup_calculator.exe",
       "assetPrefix": "",
       "source": "release",
-      "total": 55,
+      "total": 56,
       "status": "available"
     },
     {
@@ -343,6 +343,19 @@
         "home:tools-jeus-rust": 11,
         "home:tools-novel-rust": 26,
         "home:gacha-pickup-calculator-windows": 55,
+        "video-extension-local": null
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "counts": {
+        "video-desktop": 7,
+        "home:folderorganizer-rust": 23,
+        "home:bmvqolwnrrm46g5": 47,
+        "home:tools-jeus-go": 3,
+        "home:tools-jeus-rust": 11,
+        "home:tools-novel-rust": 27,
+        "home:gacha-pickup-calculator-windows": 56,
         "video-extension-local": null
       }
     }

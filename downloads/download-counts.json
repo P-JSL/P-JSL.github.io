@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-24T12:33:37Z",
+  "updated_at": "2026-11-25T11:23:24Z",
   "metric": "Published GitHub Release ZIP/EXE asset download_count (all stable versions)",
   "refresh": "scheduled GitHub Actions, four times per day; no per-click writes",
   "counts": {
     "video-desktop": 7,
     "home:folderorganizer-rust": 23,
-    "home:bmvqolwnrrm46g5": 46,
+    "home:bmvqolwnrrm46g5": 47,
     "home:tools-jeus-go": 3,
     "home:tools-jeus-rust": 11,
-    "home:tools-novel-rust": 26,
-    "home:gacha-pickup-calculator-windows": 55,
+    "home:tools-novel-rust": 27,
+    "home:gacha-pickup-calculator-windows": 56,
     "video-extension-local": null
   },
   "items": [
@@ -33,7 +33,7 @@
       "label": "Folder Organizer · Python",
       "source": "release",
       "status": "available",
-      "count": 46
+      "count": 47
     },
     {
       "id": "home:tools-jeus-go",
@@ -54,14 +54,14 @@
       "label": "Syousetu Translate · Rust",
       "source": "release",
       "status": "available",
-      "count": 26
+      "count": 27
     },
     {
       "id": "home:gacha-pickup-calculator-windows",
       "label": "Gacha Pickup Calculator · Windows",
       "source": "release",
       "status": "available",
-      "count": 55
+      "count": 56
     },
     {
       "id": "video-extension-local",
