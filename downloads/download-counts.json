@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-25T11:23:24Z",
+  "updated_at": "2026-11-26T10:58:02Z",
   "metric": "Published GitHub Release ZIP/EXE asset download_count (all stable versions)",
   "refresh": "scheduled GitHub Actions, four times per day; no per-click writes",
   "counts": {
     "video-desktop": 7,
-    "home:folderorganizer-rust": 23,
+    "home:folderorganizer-rust": 24,
     "home:bmvqolwnrrm46g5": 47,
     "home:tools-jeus-go": 3,
     "home:tools-jeus-rust": 11,
     "home:tools-novel-rust": 27,
-    "home:gacha-pickup-calculator-windows": 56,
+    "home:gacha-pickup-calculator-windows": 57,
     "video-extension-local": null
   },
   "items": [
@@ -26,7 +26,7 @@
       "label": "Folder Organizer · Rust",
       "source": "release",
       "status": "available",
-      "count": 23
+      "count": 24
     },
     {
       "id": "home:bmvqolwnrrm46g5",
@@ -61,7 +61,7 @@
       "label": "Gacha Pickup Calculator · Windows",
       "source": "release",
       "status": "available",
-      "count": 56
+      "count": 57
     },
     {
       "id": "video-extension-local",
