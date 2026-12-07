@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T10:28:08Z",
+  "updated_at": "2026-12-07T11:40:07Z",
   "metric": "Published GitHub Release ZIP/EXE asset download_count (all stable versions)",
   "refresh": "scheduled GitHub Actions, four times per day; no per-click writes",
   "counts": {
@@ -8,7 +8,7 @@
     "home:folderorganizer-rust": 25,
     "home:bmvqolwnrrm46g5": 47,
     "home:tools-jeus-go": 3,
-    "home:tools-jeus-rust": 11,
+    "home:tools-jeus-rust": 12,
     "home:tools-novel-rust": 30,
     "home:gacha-pickup-calculator-windows": 57,
     "video-extension-local": null
@@ -47,7 +47,7 @@
       "label": "JEUS Lens · Rust",
       "source": "release",
       "status": "available",
-      "count": 11
+      "count": 12
     },
     {
       "id": "home:tools-novel-rust",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "captured_at": "2026-12-06T10:28:08Z",
+  "captured_at": "2026-12-07T11:40:07Z",
   "timezone": "Asia/Seoul",
   "source": "GitHub Releases REST API: assets[].download_count",
   "series": [
@@ -51,7 +51,7 @@
       "filename": "JEUS_Lens_Rust_Windows_x64_v1.0.5.zip",
       "assetPrefix": "JEUS_Lens_Rust_Windows_x64_v",
       "source": "release",
-      "total": 11,
+      "total": 12,
       "status": "available"
     },
     {
@@ -484,6 +484,19 @@
         "home:bmvqolwnrrm46g5": 47,
         "home:tools-jeus-go": 3,
         "home:tools-jeus-rust": 11,
+        "home:tools-novel-rust": 30,
+        "home:gacha-pickup-calculator-windows": 57,
+        "video-extension-local": null
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "counts": {
+        "video-desktop": 7,
+        "home:folderorganizer-rust": 25,
+        "home:bmvqolwnrrm46g5": 47,
+        "home:tools-jeus-go": 3,
+        "home:tools-jeus-rust": 12,
         "home:tools-novel-rust": 30,
         "home:gacha-pickup-calculator-windows": 57,
         "video-extension-local": null
