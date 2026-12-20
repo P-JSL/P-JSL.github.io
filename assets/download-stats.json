@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "captured_at": "2026-12-19T07:58:42Z",
+  "captured_at": "2026-12-20T08:15:56Z",
   "timezone": "Asia/Seoul",
   "source": "GitHub Releases REST API: assets[].download_count",
   "series": [
@@ -634,6 +634,19 @@
     },
     {
       "date": "2026-12-19",
+      "counts": {
+        "video-desktop": 7,
+        "home:folderorganizer-rust": 26,
+        "home:bmvqolwnrrm46g5": 47,
+        "home:tools-jeus-go": 3,
+        "home:tools-jeus-rust": 12,
+        "home:tools-novel-rust": 31,
+        "home:gacha-pickup-calculator-windows": 57,
+        "video-extension-local": null
+      }
+    },
+    {
+      "date": "2026-12-20",
       "counts": {
         "video-desktop": 7,
         "home:folderorganizer-rust": 26,
