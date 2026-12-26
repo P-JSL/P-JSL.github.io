@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T09:05:01Z",
+  "updated_at": "2026-12-26T08:43:17Z",
   "metric": "Published GitHub Release ZIP/EXE asset download_count (all stable versions)",
   "refresh": "scheduled GitHub Actions, four times per day; no per-click writes",
   "counts": {
@@ -9,7 +9,7 @@
     "home:bmvqolwnrrm46g5": 47,
     "home:tools-jeus-go": 3,
     "home:tools-jeus-rust": 12,
-    "home:tools-novel-rust": 31,
+    "home:tools-novel-rust": 32,
     "home:gacha-pickup-calculator-windows": 57,
     "video-extension-local": null
   },
@@ -54,7 +54,7 @@
       "label": "Syousetu Translate · Rust",
       "source": "release",
       "status": "available",
-      "count": 31
+      "count": 32
     },
     {
       "id": "home:gacha-pickup-calculator-windows",
